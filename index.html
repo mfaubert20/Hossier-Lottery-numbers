@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoosier Lottery Numbers</title>
+</head>
+<body>
+    <div>
+        <h2 class="HossierLotteryNumbers">Hoosier Lottery Numbers:</h2>
+        <h3 class="Lottery"></h3>
+    </div>
+    <script>
+        const UPPER_LIMIT = 50;
+        let divLottery = document.querySelector(".Lottery");
+
+        let lotteryNumbers = "";
+
+    
+        for (let num = 1; num <= 6; num++) {
+            let randomNum = Math.floor(Math.random() * UPPER_LIMIT) + 1;
+            lotteryNumbers += num === 1 ? randomNum : ", " + randomNum;
+            console.log("Lottery number " + num + ": " + randomNum);
+        }
+
+        divLottery.textContent = lotteryNumbers;
+
+    </script>
+    
+</body>
+</html>
